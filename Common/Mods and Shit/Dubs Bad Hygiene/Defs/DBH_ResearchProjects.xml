@@ -11,6 +11,7 @@
     <researchViewY>4</researchViewY>
     <prerequisites Inherit="False">
       <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+      <li MayRequireAnyOf="cruesoe.progressionlessfurniture,ferny.progressionfurniture">Ferny_Column</li>
     </prerequisites>
     <tags>
       <li>ClassicStart</li>
