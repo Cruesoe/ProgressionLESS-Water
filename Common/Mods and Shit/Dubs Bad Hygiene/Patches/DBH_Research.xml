@@ -1225,7 +1225,7 @@
       <value>
         <prerequisites Inherit="False">
           <li>Ferny_Latrine</li>
-          <li MayRequireAnyOf="ferny.progressionfurniture,cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
+          <li MayRequire="cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
         </prerequisites>
       </value>
     </match>
@@ -1234,7 +1234,7 @@
       <value>
         <prerequisites Inherit="False">
           <li>Ferny_Latrine</li>
-          <li MayRequireAnyOf="ferny.progressionfurniture,cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
+          <li MayRequire="cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
         </prerequisites>
       </value>
     </nomatch>
