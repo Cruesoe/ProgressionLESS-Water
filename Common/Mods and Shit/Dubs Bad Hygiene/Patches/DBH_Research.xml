@@ -116,7 +116,6 @@
       <xpath>Defs/ResearchProjectDef[defName="Plumbing"]/prerequisites</xpath>
       <value>
         <prerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
           <li>Ferny_Latrine</li>
         </prerequisites>
       </value>
@@ -125,11 +124,19 @@
       <xpath>Defs/ResearchProjectDef[defName="Plumbing"]</xpath>
       <value>
         <prerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
           <li>Ferny_Latrine</li>
         </prerequisites>
       </value>
     </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[RecipeDef[@Name="MachiningPipeRecipe"]]/ResearchProjectDef[defName="Plumbing"]/prerequisites[not(li="Smithing")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="Plumbing"]/prerequisites</xpath>
+      <value>
+        <li>Smithing</li>
+      </value>
+    </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="sewagePipeStuff"]/researchPrerequisites</xpath>

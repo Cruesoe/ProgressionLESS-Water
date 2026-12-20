@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Leaves the Smithing inherited from BasePipeRecipe -->
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/RecipeDef[@Name="MachiningPipeRecipe"]/researchPrerequisites/li[text()="Machining"]</xpath>
+  </Operation>
+</Patch>
