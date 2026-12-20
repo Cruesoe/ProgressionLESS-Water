@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/PipeSystem.ProcessDef[defName="Med_VFEFactory_Make_Pipe" or defName="Med_VFEFactory_Make_PipePVC" or defName="Med_VFEFactory_Make_PipeConcrete" or defName="Med_VFEFactory_Make_PipeHeavyDuty"]/researchPrerequisites/li[text()="Machining"]</xpath>
+    <value>
+      <li>Ferny_Pipes</li>
+    </value>
+  </Operation>
+</Patch>

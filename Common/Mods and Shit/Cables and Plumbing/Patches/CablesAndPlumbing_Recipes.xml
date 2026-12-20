@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- BasePipeRecipe keeps Smithing on every machining pipe recipe -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[@Name="MachiningPipeRecipe"]/researchPrerequisites/li[text()="Machining"]</xpath>
+    <value>
+      <li>Ferny_Pipes</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/RecipeDef[defName="Med_Make_PipeHeavyDuty"]/researchPrerequisites/li[text()="Machining"]</xpath>
+    <value>
+      <li>Ferny_Pipes</li>
+    </value>
+  </Operation>
+</Patch>

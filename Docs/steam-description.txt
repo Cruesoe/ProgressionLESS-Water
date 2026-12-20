@@ -10,7 +10,7 @@
 [/list]
 
 [h2]Why "LESS"?[/h2]
-Progression: Water adds up to [b]36 research projects[/b] depending on your mods. This fork cuts that to [b]at most 8[/b]:
+Progression: Water adds up to [b]39 research projects[/b] depending on your mods. This fork cuts that to [b]at most 9[/b]:
 [list]
 [*][b]Primitive hygiene[/b] (Neolithic): latrine, burn pit, water well, water tub, bath mat, stall door, litter box, water trough and water bowl
 [*][b]Water supply[/b] (Medieval): wind pump, groundwater and surface water intakes, water butt, water tower, plumbing valve, and DBH Expanded's water tank
@@ -19,6 +19,7 @@ Progression: Water adds up to [b]36 research projects[/b] depending on your mods
 [*][b]Sinks and fountains[/b] (Industrial): kitchen sink and drinking fountain
 [*][b]Large water storage[/b] (Industrial): huge water tower, and DBH Expanded's large water tank and large hot water tank
 [*][b]Medieval burn pit[/b] and [b]Cesspit[/b] (Medieval, with Medieval Overhaul)
+[*][b]Pipes[/b] (Industrial, with Cables and Plumbing): pipes made in batches at the machining table, and heavy-duty pipes, including VFE Factory's automated pipe processes
 [/list]
 Everything else unlocks with the research it already builds on:
 [list]
@@ -38,6 +39,7 @@ Supports:
 [*]Dubs Bad Hygiene (needed for any of this mod's research)
 [*][FM] DBH Addon: Expanded Pack
 [*]Medieval Overhaul
+[*]Cables and Plumbing - Spliced & Wyed
 [*]VFE Production/Farming - Dubs Bad Hygiene Patches
 [*]Vanilla Factions Expanded - Tribals
 [*]ProgressionLESS: Furniture and Progression: Furniture

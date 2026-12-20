@@ -12,7 +12,7 @@
 
 Overhauls water research, so every well, pump, pipe and plumbing fixture has a place in the research tree.
 
-The &quot;LESS&quot; is less research: Progression: Water adds up to 36 research projects depending on your mods. This fork groups them into at most 8, such as primitive hygiene, water supply and basic fixtures, and folds a few more into Dubs Bad Hygiene&apos;s own projects. Everything stays in the same era, and still needs the other research it did before.
+The &quot;LESS&quot; is less research: Progression: Water adds up to 39 research projects depending on your mods. This fork groups them into at most 9, such as primitive hygiene, water supply and basic fixtures, and folds a few more into Dubs Bad Hygiene&apos;s own projects. Everything stays in the same era, and still needs the other research it did before.
 
 Forked from Progression: Water by ferny.
 Huge thanks to ferny for the original mod and all the Progression work this builds on. Replaces the original; do not use both.
@@ -42,5 +42,6 @@ For a really good modpack, check out The Progression Modpack on the Steam Worksh
     <li>ferny.progressionbionics</li>
     <li>cruesoe.progressionlessbionics</li>
     <li>ferny.consistenttext</li>
+    <li>daniangione.medicalpol.cablesandplumbing</li>
   </loadAfter>
 </ModMetaData>
