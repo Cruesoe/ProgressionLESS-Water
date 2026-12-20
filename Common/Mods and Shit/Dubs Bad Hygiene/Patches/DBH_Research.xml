@@ -130,6 +130,15 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="Ferny_Pipes"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="Plumbing"]/prerequisites</xpath>
+      <value>
+        <li>Ferny_Pipes</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="sewagePipeStuff"]/researchPrerequisites</xpath>
     <match Class="PatchOperationRemove">
       <xpath>Defs/ThingDef[defName="sewagePipeStuff"]/researchPrerequisites</xpath>

@@ -7,10 +7,4 @@
       <li>Ferny_Pipes</li>
     </value>
   </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>Defs/RecipeDef[defName="Med_Make_PipeHeavyDuty"]/researchPrerequisites/li[text()="Machining"]</xpath>
-    <value>
-      <li>Ferny_Pipes</li>
-    </value>
-  </Operation>
 </Patch>

@@ -19,7 +19,7 @@ Progression: Water adds up to [b]39 research projects[/b] depending on your mods
 [*][b]Sinks and fountains[/b] (Industrial): kitchen sink and drinking fountain
 [*][b]Large water storage[/b] (Industrial): huge water tower, and DBH Expanded's large water tank and large hot water tank
 [*][b]Medieval burn pit[/b] and [b]Cesspit[/b] (Medieval, with Medieval Overhaul)
-[*][b]Pipes[/b] (Industrial, with Cables and Plumbing): pipes made in batches at the machining table, and heavy-duty pipes, including VFE Factory's automated pipe processes
+[*][b]Pipes[/b] (Medieval, with Cables and Plumbing): pipes made in batches at the machining table, including VFE Factory's automated pipe processes; Plumbing needs it
 [/list]
 Everything else unlocks with the research it already builds on:
 [list]

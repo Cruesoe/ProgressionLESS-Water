@@ -3,14 +3,14 @@
   <ResearchProjectDef>
     <defName>Ferny_Pipes</defName>
     <label>pipes</label>
-    <description>Manufacture pipes in large batches at a machining table, and assemble wide, reinforced heavy-duty pipes for industrial fluid and material transport.</description>
-    <baseCost>750</baseCost>
-    <techLevel>Industrial</techLevel>
+    <description>Manufacture pipes in large batches at a machining table.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
     <tab>Main</tab>
     <researchViewX>7.00</researchViewX>
     <researchViewY>8.80</researchViewY>
     <prerequisites>
-      <li>Machining</li>
+      <li>Smithing</li>
     </prerequisites>
   </ResearchProjectDef>
 </Defs>
