@@ -3,7 +3,7 @@
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/PipeSystem.ProcessDef[defName="Med_VFEFactory_Make_Pipe" or defName="Med_VFEFactory_Make_PipePVC" or defName="Med_VFEFactory_Make_PipeConcrete"]/researchPrerequisites/li[text()="Machining"]</xpath>
     <value>
-      <li>Ferny_Pipes</li>
+      <li>Smithing</li>
     </value>
   </Operation>
 </Patch>

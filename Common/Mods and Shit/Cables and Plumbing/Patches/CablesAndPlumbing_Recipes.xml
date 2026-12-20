@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- BasePipeRecipe keeps Smithing on every machining pipe recipe -->
-  <Operation Class="PatchOperationReplace">
+  <!-- Leaves the Smithing inherited from BasePipeRecipe -->
+  <Operation Class="PatchOperationRemove">
     <xpath>Defs/RecipeDef[@Name="MachiningPipeRecipe"]/researchPrerequisites/li[text()="Machining"]</xpath>
-    <value>
-      <li>Ferny_Pipes</li>
-    </value>
   </Operation>
 </Patch>
