@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="EEG_WaterTowerS"]/comps/li[@Class="DubsBadHygiene.CompProperties_WaterStorage"]/WaterStorageCap</xpath>
+    <value>
+      <WaterStorageCap>500</WaterStorageCap>
+    </value>
+  </Operation>
+</Patch>
